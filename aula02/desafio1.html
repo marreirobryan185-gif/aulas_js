@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="...">
+    <meta name="keywords" content="sites, web">
+    <meta name="author" content="Bryan>
+    <title>Aula 2 introdução ao java </title>
+
+    <!-- <link rel=" icon" type="images/png"
+        href="//sc.ltwebstatic.com/she_dist/images/touch-icon-ipad-72-452a7213ef.png">
+    <link rel="icon" type="images/png" href="img/favicon.jpg.jpg">
+
+</head>
+
+<body>
+    <h1>Manipulando elemnetos (tags) <mark>do HTML atraves do java</mark></h1>
+    <hr>
+
+    <div>
+
+        <p>Bryan</p>
+        <p>Siqueira</p>
+        <p>Marreiro</p>
+
+    </div>
+    <script>
+        const tags_p = document.getElementsByTagName('p')
+        console.log(tags_p);
+
+        let tags_p_1 = (tags_p)[0]
+        console.log(tags_p_1);
+        tags_p_1.style.backgroundColor = "yellow";
+        tags_p_1.style.color = "black";
+        tags_p_1.style.textAlign = "center";
+        tags_p_1.style.fontSize = "25pt";
+
+
+
+        let tags_p_2 = (tags_p)[1]
+        console.log(tags_p_2);
+        tags_p_2.style.backgroundColor = "red";
+        tags_p_2.style.color = "green";
+        tags_p_2.style.textAlign = "center";
+        tags_p_2.style.fontSize = "25pt";
+
+
+        let tags_p_3 = (tags_p)[2]
+        console.log(tags_p_3); tags_p_3.style.backgroundColor = "black";
+        tags_p_3.style.color = "pink";
+        tags_p_3.style.textAlign = "center";
+        tags_p_3.style.fontSize = "25pt";
+
+        tags_p_3.innerText = "A turma do DEV é espetacular demais!"
+        document.write('<h2>BOAAAA, <mark>javascript é muito legal!</mark></h2>')
+
+
+        const div1 = document.getElementsByTagName('div')
+        let div = (div1)[0]
+        console.log(div);
+        div.style.backgroundColor = "white";
+        div.style.color = "red";
+        div.style.textAlign = "center";
+        div.style.fontSize = "25pt";
+
+
+        const body1 = document.getElementsByTagName('body')
+        let body = (body1)[0]
+        console.log(body);
+        body.style.backgroundColor = "blue";
+        body.style.color = "black";
+        body.style.textAlign = "center";
+        body.style.fontSize = "25pt";
+
+
+
+
+
+    </script>
+
+
+
+
+
+    </ul>
+
+
+
+
+</body>
+
+</html>
